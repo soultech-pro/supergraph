@@ -1,0 +1,23 @@
+# Block all dotfiles & dot-directories by default (.venv, .supergraph, .pytest_cache, .ruff_cache, .env, .vscode, .idea, .claude, .cursor, .DS_Store, etc.)
+.*
+!.gitignore
+
+# Python build & cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+env/
+htmlcov/
+coverage.xml
+
+# Node / Rust / Go / Logs / Temp
+node_modules/
+target/
+*.log
+*.tmp
+*.swp
+*.swo
