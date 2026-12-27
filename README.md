@@ -1,4 +1,4 @@
-# Supergraph v6.0
+# Supergraph v1.1c
 
 **Deterministic Polyglot AST Cockpit, Graph MRI, Brick Engine & Hot-Graph MCP Server** for TypeScript/React, Python, Go, Rust, and Prisma/SQL repositories.
 
