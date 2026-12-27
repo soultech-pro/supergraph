@@ -137,4 +137,4 @@ Agents immediately gain 30+ zero-hallucination tools (`sg_brief`, `sg_ctx`, `sg_
 
 ## License
 
-MIT © [soultech-pro](https://github.com/soultech-pro)
+AGPL-3.0 © [soultech-pro](https://github.com/soultech-pro)
